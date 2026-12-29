@@ -18,6 +18,10 @@ To the fullest extent the law allows, the author is not liable for any loss or d
 
 Back up important files first. Jarvis needs a strong PC, downloads very large files and makes the graphics card work hard, which uses power and makes heat.
 
+Do not install version 1.1 on a computer with less than 16 GB of memory (RAM), or without an NVIDIA graphics card with at least 8 GB of video memory (VRAM). On such a computer he can be very slow, freeze the screen or crash the computer. Films, music and sound effects need 12 GB of VRAM or more. Meeting these numbers is no promise that he runs well on your computer.
+
+Jarvis is shared on GitHub for people who know what they are downloading and installing. If you are not sure, do not install him, or ask someone who knows computers.
+
 ## 3. Artificial intelligence makes mistakes
 
 Jarvis answers with AI models. They can be wrong, out of date, biased, offensive or made up, and still sound sure. Check anything important yourself.

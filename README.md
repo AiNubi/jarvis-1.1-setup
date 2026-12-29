@@ -2,12 +2,46 @@
 
 New: eight more looks, eight more holograms, and typing by voice. Ask for any page of the menu, then just speak, and he writes it there.
 
+## STOP: check your computer first
+
+> [!WARNING]
+> **DO NOT INSTALL JARVIS 1.1 ON A COMPUTER WITH LOW VIDEO MEMORY (VRAM).**
+> With less than 8 GB of VRAM, or without an NVIDIA card, he can be very slow, freeze the screen or crash the computer. He has not been tested on such computers.
+
+| | Minimum | For films, music and sound effects |
+|---|---|---|
+| Windows | Windows 11, 64-bit, or an up-to-date Windows 10 | the same |
+| Memory (RAM) | 16 GB | 32 GB is better |
+| Graphics card | NVIDIA with 8 GB of VRAM | NVIDIA with 12 GB of VRAM or more |
+| Free space | about 18 GB | up to about 132 GB for everything |
+
+Tested only on one PC: NVIDIA RTX 5080 (16 GB of VRAM), 31 GB of usable memory. Meeting the minimum is no promise that he runs well on yours.
+
+**How to check your VRAM:** press Ctrl+Shift+Esc, choose Performance, then GPU, and read "Dedicated GPU memory". Your RAM is under Memory.
+
+**Know what you are doing.** This is a free hobby project from GitHub, not a shop product, and nobody can promise support. The setup program downloads and installs other programs and very large files on your computer. Back up your files first. If you are not sure, do not install it, or ask someone who knows computers. **By downloading or installing Jarvis you accept that you do so at your own risk**, as written in the [disclaimer](DISCLAIMER.md).
+
+## Free space
+The setup file is small, but it downloads the big parts you choose. This is the free space setup asks for:
+
+| What you install | Free space |
+|---|---|
+| Basic Jarvis: his brain, hearing, voice and 3D objects | about 18 GB (about 15 GB with the smallest brain) |
+| Films and story films | 46 GB more |
+| Music and songs | 18 GB more |
+| Sound effects | 26 GB more |
+| Uncensored brain (adults only, 18+) | 24 GB more |
+| Everything | about 132 GB |
+
+Setup needs extra room while it works; afterwards everything together uses roughly 85 GB. The brains always go on the drive with your user folder, usually C.
+
+
 ## Install
 1. Download **Jarvis-1.1-Setup.zip** from the [Releases page](https://github.com/AiNubi/jarvis-1.1-setup/releases/latest).
 2. Right-click the zip file, choose **Extract All**, and open the new folder.
 3. Double-click **Jarvis-1.1-Setup.exe**, read the disclaimer, and choose the parts you want.
 
-It needs 64-bit Windows 11, or an up-to-date Windows 10. A strong NVIDIA card (12 GB or more) is best, and is needed for films, music and sound effects. The setup file is small, but it downloads at least 5 to 10 GB more, and much more with every part. Windows may warn that the publisher is unknown, because the program is not signed with a paid certificate.
+Windows may warn that the publisher is unknown, because the program is not signed with a paid certificate.
 
 ## If you already have an older Jarvis
 Close him and run this setup. It replaces the older version with Jarvis 1.1 in the same folder: about 2 MB, sometimes up to 60. His brain, voice, films and other big files are not downloaded again, and your notes, contacts and settings stay. If the new version does not start, the old one comes back. Do not uninstall the older version first: that removes the big files too.
@@ -22,4 +56,4 @@ The code has the MIT licence ([LICENSE](LICENSE)). Provided "as is", without war
 
 Credit: this Jarvis started by following the channel Zubair Trabzada | AI Workshop.
 
-SHA-256 of Jarvis-1.1-Setup.exe, inside the zip: `5d5a6c0a719ce8e0c308384332092e62cddba389ef6b182ec35fdfc24b96263c`
+SHA-256 of Jarvis-1.1-Setup.exe, inside the zip: `dc186e36f0f26402b42ab5e3d3a13bb9761679d39ef8c98c935b280a22950c54`
