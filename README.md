@@ -2,6 +2,10 @@
 
 New: eight more looks, eight more holograms, and typing by voice. Ask for any page of the menu, then just speak, and he writes it there.
 
+## Found an error?
+
+Ask your own AI assistant to help you fix it, then run Jarvis again. The code is open. Once he is installed, you can improve him your own way, or wait for the next version. A new version replaces his program files, so keep a copy of your own changes.
+
 ## STOP: check your computer first
 
 > [!WARNING]
