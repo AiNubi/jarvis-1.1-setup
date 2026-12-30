@@ -56,4 +56,4 @@ The code has the MIT licence ([LICENSE](LICENSE)). Provided "as is", without war
 
 Credit: this Jarvis started by following the channel Zubair Trabzada | AI Workshop.
 
-SHA-256 of Jarvis-1.1-Setup.exe, inside the zip: `2c0f402f1b2e40cd6a70f0bf3bfa0017cb39286d5e8996c297db938d06e4461f`
+SHA-256 of Jarvis-1.1-Setup.exe, inside the zip: `3d32a59ae1b4881048420e4ef645ef02984be2e46f57767c8a3968b8f4aa4b08`
