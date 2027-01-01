@@ -4,7 +4,9 @@ New: eight more looks, eight more holograms, and typing by voice. Ask for any pa
 
 ## Found an error?
 
-Ask your own AI assistant to help you fix it, then run Jarvis again. The code is open. Once he is installed, you can improve him your own way, or wait for the next version. A new version replaces his program files, so keep a copy of your own changes.
+You don't need an AI for the first steps: close Jarvis, open him again, and say or type "Check everything". He tests himself and explains what is wrong. If a part is missing, run Jarvis Setup again and tick it.
+
+Still stuck? Ask your own AI assistant to help you fix it, then run Jarvis again. The code is open. Once he is installed, you can improve him your own way, or wait for the next version. A new version replaces his program files, so keep a copy of your own changes.
 
 ## STOP: check your computer first
 
@@ -60,4 +62,4 @@ The code has the MIT licence ([LICENSE](LICENSE)). Provided "as is", without war
 
 Credit: this Jarvis started by following the channel Zubair Trabzada | AI Workshop.
 
-SHA-256 of Jarvis-1.1-Setup.exe, inside the zip: `683da88141492acbf979966cb0b1187d7efafefaef399e92085ad0dfd9ee1df3`
+SHA-256 of Jarvis-1.1-Setup.exe, inside the zip: `cd14138e64674248aac9b09f945e49e986bd7fa2524288d1aefa2658242d30d1`
